@@ -1,0 +1,124 @@
+45 Atualize arquivos no índice
+d Você começou a trabalhar e alterou vários arquivos. O Git deixa você escolher quais mudanças vão entrar no próximo commit. Para isso, atualize a versão de cada arquivo escolhido no índice.||Assim, você consegue fazer commits menores, que mostram melhor o que mudou.||O comando é o mesmo de antes, `git add`!
+# Altere todos os arquivos.
+# Adicione apenas a e c e faça um commit. Depois, faça outro só com b.
+f Muito bem! Use git checkout para viajar entre os commits e conferir o conteúdo de cada um.
+46 Restaure arquivos a partir do índice
+d Você mudou alguns arquivos e resolveu descartar as alterações. Use `git checkout` para restaurá-los.||E se você já tiver atualizado o índice, como no caso do arquivo c? Primeiro, restaure o índice!
+# Desfaça todas as mudanças nos arquivos locais.
+47 Apague um arquivo no próximo commit
+d Use `git rm` para remover um arquivo da pasta de trabalho e do índice. A exclusão aparecerá no próximo commit.||Se o arquivo tiver alterações, desfaça essas mudanças primeiro.
+# Faça um commit que exclua todos os arquivos.
+48 Boas-vindas à escola!
+d Depois de toda essa confusão, você decide se matricular na Escola de Viagens no Tempo no dia seguinte.||O professor recebe você com um sorriso. “Olá! Quer contar para a turma como você se chama?”
+# Apresente-se.
+# Preencha a ficha de matrícula e faça um commit.
+f “Que bom ter você aqui!||O Git ajuda a corrigir problemas do passado e a trabalhar com outros estudantes de viagens no tempo. É uma ferramenta poderosa e muito popular! Até a primeira aula de amanhã!”
+49 Primeiros passos no terminal
+d Este protótipo pressupõe alguma prática com a linha de comando. Estes comandos vão ajudar.||    ls|    echo conteudo > arquivo|    cat arquivo|    mkdir pasta||Encontre o enigma na pasta atual e escreva a resposta em inglês no arquivo answer!
+f Nhac, nhac!||Por limitações técnicas, ainda não dá para usar cd neste protótipo. Mas você não vai precisar navegar muito pelas pastas. :)
+50 Crie blobs
+d A ideia central do Git é simples. Ele armazena objetos, como arquivos identificados por um código único, o ID.||Há quatro tipos de objeto no Git. São eles os blobs, as árvores, os commits e as tags. O mais simples é o blob, que guarda conteúdo, como um trecho de texto.||Vamos criar alguns blobs! Escreva o conteúdo em um arquivo e use||    git hash-object -w <arquivo>||A opção -w vem de write, que significa escrever. Ela manda o Git gravar o blob no disco.||Crie três blobs!
+f Você também pode criar um blob em uma única linha.||    echo "um conteúdo incrível" | git hash-object -w --stdin||Já reparou que dá para arrastar e soltar todos os objetos? :)
+51 Remova blobs
+d Há um comando simples para apagar objetos sem referências.||    git prune||Remova todos os blobs deste repositório.
+f O comando git prune é útil para limpar objetos que você criou e não usa mais.||Você também pode clicar em “Reiniciar” para recomeçar a fase.
+52 Crie um commit
+d Uma árvore descreve a estrutura de pastas em determinado momento. Seria bom saber quando ela ficou daquele jeito e quem fez as mudanças, certo?||Para isso existem os commits! Cada commit aponta para uma árvore e guarda informações adicionais. Para criar um, use||    git commit-tree <árvore> -m "Descrição do commit"||Crie um commit a partir da árvore deste repositório.
+53 Commits pais
+d Com o comando commit-tree, você pode indicar um commit pai.||    git commit-tree <árvore> -m "Descrição" -p <commit-pai>||Crie uma cadeia de três commits!||Uma dica. Você vai precisar de uma árvore. Qual é a maneira mais fácil de conseguir uma?
+54 Um losango de commits
+d Um commit pode ter vários pais! Basta repetir a opção -p.||    git commit-tree <árvore> -m "Descrição" -p <pai1> -p <pai2>||Monte um losango de commits. Faça dois commits apontarem para o mesmo pai e depois faça um quarto commit apontar para os dois.
+55 Adicione entradas ao índice
+d Os blobs costumam guardar o conteúdo de arquivos. Sozinhos, não têm nem nome!||O índice do Git associa cada blob a um nome de arquivo e a permissões de acesso.||O jeito mais prático de adicionar uma entrada é usar um arquivo existente.||    echo "meu conteúdo" > arquivo|    git update-index --add arquivo||Adicione três entradas ao índice. Para um desafio extra, tente incluir um arquivo dentro de uma pasta, como pasta/arquivo.
+f Também dá para adicionar uma entrada diretamente.||    git update-index --add --cacheinfo <modo>,<hash-do-blob>,<nome>||Os três primeiros dígitos do modo indicam o tipo da entrada. O código 100 identifica um arquivo comum.||Os três últimos indicam as permissões. Para esses arquivos, use 644 para um arquivo não executável ou 755 para um executável.||Clique com o botão direito em um objeto para inserir o hash dele no terminal! :)
+56 Remova entradas do índice
+d Para remover uma entrada do índice, use um comando como este.||    git update-index --force-remove <arquivo>||Remova todas as entradas do índice!
+57 Atualize uma entrada do índice
+d Para atualizar uma entrada do índice, você pode alterá-la diretamente. Não precisa apagá-la e criar outra com o mesmo nome.||Coloque o novo conteúdo em um arquivo com o nome correspondente e execute||    git update-index <arquivo>||Isso cria um novo blob e atualiza o hash da entrada no índice.||Atualize uma das entradas!
+# Atualize uma entrada do índice.
+58 Desafio do apocalipse
+d Apague todos os objetos deste repositório usando apenas comandos Git!||Dois comandos que podem ajudar são||    git prune|    git reflog expire
+59 Um blob precioso
+d Crie duas árvores que apontem para o mesmo blob!
+60 Uma árvore dentro da outra
+d Construa uma cadeia de três árvores que não apontem para mais nada.||Este desafio é difícil! O comando `git mktree` pode ajudar.
+61 Crie referências
+d Vamos conhecer as referências, ou refs. Elas são ponteiros para objetos e ajudam você a localizar cada coisa no repositório.||Para criar ou atualizar uma referência, use||    git update-ref refs/<nome> <novo-valor>||Comece o nome com refs/. Essa convenção permite que o Git localize as referências. Se esquecer o prefixo, a referência não vai aparecer aqui.||Crie referências para todos os objetos deste repositório!
+62 Mova referências
+d Para mudar o destino de uma referência, use o mesmo comando de criação.||    git update-ref refs/<nome> <objeto>||Faça todas as referências deste repositório apontarem para a árvore.
+63 Apague referências
+d Por fim, para apagar uma referência, use||    git update-ref -d refs/<nome>||Apague todas as referências! :P Quer dizer, todas menos HEAD. HEAD é especial.
+64 Referências simbólicas
+d Uma referência pode apontar para outra referência. Nesse caso, ela se chama referência simbólica.||Para criar ou atualizar uma referência simbólica, use||    git symbolic-ref <nome> <referência>||Crie uma referência simbólica chamada refs/rainbow!
+65 Desfaça uma referência simbólica
+d Você tem uma referência simbólica, que aponta para outra referência. Agora quer que ela volte a apontar diretamente para um objeto. Parece simples, mas há um detalhe. :)||O que acontece quando você tenta apontar a referência simbólica para o blob com `git update-ref`?||Opa! Por padrão, o Git segue a referência simbólica e atualiza o destino dela. Para alterar a própria referência, coloque a opção --no-deref logo depois de update-ref.||Curioso, né?
+f Ufa! Já vimos blobs, índice, árvores, commits e referências!||Agora você conhece quase tudo sobre a estrutura interna de um repositório Git. Muito legal! :)||O resto é, em grande parte, um conjunto de convenções e comandos que facilitam o uso dos objetos.||Ainda não exploramos alguns temas.||• Objetos de tag, o quarto tipo de objeto, parecidos com referências com descrição e autoria.|• Configurações, que permitem definir repositórios remotos, por exemplo.|• Trabalho com arquivos locais, uma parte bem importante! :P||Agradecemos por jogar! Experimente também os desafios do menu. Alguns são bem avançados!
+66 Crie uma árvore
+d Agora que o índice está pronto, que tal guardar uma cópia permanente desse estado?||É para isso que serve o segundo tipo de objeto, a árvore. Para criar uma a partir do índice, use||    git write-tree||Experimente! :)
+f Boa!||Consegue criar uma árvore diferente? Altere o índice e execute git write-tree de novo!
+67 Árvores aninhadas
+d Árvores também podem apontar para outras árvores. Assim, representam pastas dentro de pastas.||Se você adicionar ao índice um arquivo dentro de uma pasta e executar `git write-tree`, o Git criará uma árvore para a pasta e ligará o blob a ela.||Monte um boneco de palitos como o da esquerda. A primeira árvore deve apontar para dois blobs e para outra árvore, que também deve apontar para dois blobs.
+68 Leia uma árvore
+d Você pode ler uma árvore a qualquer momento e deixar o índice exatamente igual ao conteúdo dela. O comando é||    git read-tree <árvore>||Use o hash de qualquer árvore no lugar de <árvore>. Clique nela com o botão direito para inserir o hash no terminal.||Experimente carregar algumas árvores deste repositório no índice!
+69 Por dentro do Git
+d Este é o primeiro protótipo do jogo de Git de @bleeptrack e @blinry. Agradecemos a visita! <3||Digite comandos Bash no terminal abaixo para interagir com o repositório identificado como yours. O gráfico mostra o estado interno dele.||Para começar, inicialize um repositório Git vazio na pasta atual.||    git init
+f Muito bem!||Um repositório Git vazio é... bem vazio mesmo. A única coisa que sempre existe é uma referência chamada HEAD. Vamos descobrir o que ela faz mais adiante.||Antes disso, vamos conhecer os fundamentos!||Quando quiser avançar, clique em “Próxima fase”.
+70 Cancele um merge
+d Às vezes, ao unir dois commits, surge um conflito que você prefere resolver depois.||Você pode cancelar o merge e tentar novamente mais tarde. Durante o processo, use||    git merge --abort||Tente unir os dois commits e depois cancele o merge.
+# Tente fazer um merge.
+# Cancele o merge.
+f Ah, vamos deixar esse merge para depois...
+71 Recupere a última versão
+d Você já estava há um bom tempo escrevendo a redação quando seu gato resolveu “ajudar” e passeou pelo teclado. Ficou tudo bagunçado! :/||Ainda bem que temos o Git! Use `checkout` para descartar as mudanças do gato e voltar à versão do último commit.
+# Restaure a versão do último commit.
+72 Clone um repositório
+d Use clone para copiar o repositório do seu amigo, altere alguma coisa e envie o resultado de volta com push.
+73 Faça um commit!
+d Para praticar, faça um commit em que todos os arquivos contenham a letra x.
+# No último commit de main, o arquivo a deve conter x.
+# No último commit de main, o arquivo b deve conter x.
+# No último commit de main, o arquivo c deve conter x.
+74 Faça um commit mais rápido
+d Há um truque para economizar tempo. No lugar de git commit, use||    git commit -a||O Git vai incluir automaticamente as mudanças nos arquivos que ele já acompanha. Bem prático!
+# Faça um commit em que todos os arquivos contenham x.
+75 Busque mudanças nos remotos
+d Aqui você já tem dois remotos configurados. Use `git remote` para listar os dois.||Busque as mudanças de ambos com fetch e compare as sugestões.||Depois, faça um novo commit a partir do seu commit original com uma proposta que agrade aos dois.
+# Faça uma proposta que friend1 aceite.
+# Faça uma proposta que friend2 aceite.
+76 Dormir para quê?
+d Pensando melhor, você decidiu que não precisa dormir.||Então a cama pode virar outro móvel. Que tal aproveitar a madeira?
+# Dê outro nome à cama e escreva uma nova descrição.
+f Boa! Ainda parece um pouco confortável!||Você sai de casa com vontade de começar a primeira aula na Escola de Viagens no Tempo.
+77 Renomeie um arquivo no próximo commit
+d Quando quiser mudar o nome de um arquivo no próximo commit, use||    git mv [arquivo] [novo-nome]||O efeito é parecido com criar uma cópia com outro nome e remover a versão antiga.
+# Renomeie o arquivo b para x e faça um commit.
+78 Boas-vindas!
+d Vamos começar uma nova viagem no tempo!
+# Inicialize sua máquina do tempo mais uma vez.
+79 Uma mão lava a outra
+d O gráfico mostra os acontecimentos e as linhas do tempo que a sua máquina conhece.||Mas ninguém precisa viajar sozinho! Seu parceiro já preparou um merge. Use a carta pull para trazer o resultado para sua máquina.||Acrescente um novo acontecimento. O que Sam vai comer no jantar? Depois, use `push` para enviar o resultado ao seu parceiro.||Você só pode modificar diretamente sua própria máquina do tempo, que fica na parte de baixo.
+# Forme um losango abaixo do commit pai de main.
+f Na vida real, é comum que muitos viajantes do tempo trabalhem em equipe para construir um futuro melhor! :)
+80 Adicione um remoto
+d Vamos trabalhar em equipe! O repositório do seu amigo está em ../friend. Para adicioná-lo, use||    git remote add [nome] [URL]||Escolha um nome curto para o remoto. Neste exemplo, use friend.||Depois, traga os commits do remoto com||    git pull friend||Tem uma carta para você!
+# Adicione um remoto que aponte para ../friend.
+# Traga as mudanças do remoto com pull.
+81 Renomeie e remova remotos
+d Você já tem dois remotos configurados. Use `git remote` para ver a lista.
+# Corrija o nome com git remote rename <antigo> <novo>.
+# Confira se o nome errado desapareceu.
+# Use git remote remove <remoto> para apagar o indesejado.
+82 Uma visita ao passado
+d Você já trabalha na redação há algum tempo, mas não gostou das mudanças recentes. Quer voltar à versão chamada “Melhor versão”!||Sem problema! Use a carta checkout para recuperar a redação de um commit antigo.
+# Por nostalgia, recupere a cópia da redação indicada acima.
+83 Divida um commit
+d As duas mudanças ficaram no mesmo commit! Separe-as em dois commits.
+84 Um passo depois do outro
+d Às vezes, é melhor registrar a ordem em que as coisas mudaram do que juntar tudo em um único commit.||O que aconteceu aqui? Use a carta add para separar as mudanças e faça dois commits em uma ordem que faça sentido.
+85 Prazer em conhecer você!
+d Apresente-se com estes comandos, substituindo os exemplos pelo nome e pelo e-mail que quiser usar no jogo.||    git config --global user.name "Seu Nome"|    git config --global user.email "voce@exemplo.com"
+# Configure seu nome.
+# Configure seu endereço de e-mail.
+86 Ignore arquivos
+d Essa galinha não para quieta e muda o tempo todo. Não queremos incluir o arquivo chicken nos commits.||Inclua o nome dele no arquivo .gitignore e experimente usar `git add .`!

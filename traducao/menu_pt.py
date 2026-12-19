@@ -1,0 +1,43 @@
+ui={
+'label':'rótulo','Description':'Descrição','Draw new cards':'Comprar cartas','title':'Título','root':'Raiz','dir':'Pasta','Save':'Salvar',
+'filename':'arquivo','Please enter a value:':'Digite um valor','Back':'Voltar','Reload':'Reiniciar',
+'Help us improving Oh My Git! by\nanswering some questions:':'Ajude a melhorar o Oh My Git!\nResponda à nossa pesquisa.',
+'To the survey /o/':'Ir à pesquisa','Level name here!':'Nome da fase','Level description here!':'Descrição da fase',
+'Cards!':'Cartas','Tip!':'Dica','Next level':'Próxima fase','Toggle music':'Música',
+'by bleeptrack & blinry':'por bleeptrack e blinry','Original score by winniehell':'Trilha original de winniehell',
+'Levels':'Fases','Sandbox':'Modo livre','Quit':'Sair',"Sure, I'll install it!":'Vou instalar o Git!',
+'object_id':'identificador','Got it!':'Entendi!','Repo name':'Repositório','Index:':'Índice','Update':'Atualizar',
+'Hide trees and blobs':'Ocultar árvores e blobs','Support us! (Open two browser tabs)':'Apoie o jogo (abre duas abas)','Text here':'Digite aqui',
+}
+multi={
+'Hi! It seems': 'Olá! Parece que o Git ainda não está instalado.\n\nNo Linux, use o gerenciador de pacotes da sua distribuição. Procure pelo pacote “git”.\n\nNo macOS 10.8 ou anterior, baixe o Git em git-scm.com.',
+'Thanks for playing!':'Agradecemos por jogar!\n\nOh My Git! é gratuito e de código aberto. <3\n\nSe o jogo ajudou você, considere apoiar o projeto no Patreon.',
+'This is a hint!':'Aqui vai uma dica!'
+}
+constants={
+'These are your cards! Drag them to highlighted areas to play them!':'Estas são suas cartas! Arraste uma delas até uma área destacada para usá-la.',
+'New file':'Novo arquivo',
+'Click on these files to edit them!':'Clique nos arquivos para editá-los!',
+'(no description)':'(sem descrição)',
+"Good job, you solved the level!\n\nFeel free to try a few more things or click 'Next level'.":'Muito bem! Você concluiu a fase.\n\nContinue experimentando ou clique em “Próxima fase”.',
+'Complete the goal of this level':'Cumpra o objetivo desta fase.',
+'You get a golden badge for each level you solve without using the playing cards! Can you solve them all using the command line?':'Cada fase que você conclui sem cartas rende uma medalha de ouro! Consegue vencer todas só pelo terminal?',
+'You can drag these around with your mouse!':'Arraste os objetos com o mouse para mudar a posição deles!',
+'Got it!':'Entendi!', 'Interesting!':'Interessante!', 'Very useful!':'Que útil!', 'Cool!':'Legal!', 'Nice!':'Boa!', 'Thanks!':'Valeu!', 'Whatever...':'Tanto faz...', 'Okay!':'Certo!', 'Yay!':'Viva!', 'Awesome!':'Incrível!',
+'This is the time machine of another person! To interact with it, you need special commands!':'Esta é a máquina do tempo de outra pessoa! Use os comandos de repositórios remotos para interagir com ela.',
+'This is your terminal! All commands are executed here, and you can see their output. You can also type your own commands here!':'Este é o terminal! Aqui você vê os comandos e seus resultados. Também pode digitar seus próprios comandos.',
+"Level '%s' is specified in the sequence, but could not be found":"Não foi possível encontrar a fase '%s' da sequência.",
+"Chapter '%s' is specified in the sequence, but could not be found":"Não foi possível encontrar o capítulo '%s' da sequência.",
+'Level %s does not exist.':'A fase %s não existe.',
+'Could not change to sandbox scene':'Não foi possível abrir o modo livre.',
+'Directory %s does not exist':'A pasta %s não existe.',
+'Unsupported OS: %s':'Sistema sem suporte (%s)',
+'Unimplemented OS: %s':'Sistema ainda sem suporte (%s)',
+'Refusing to delete directory %s that does not start with %s':'A pasta %s não será apagada porque o caminho não começa com %s',
+"Could not connect TextEditor's hide signal":'Falha ao conectar o sinal de fechamento do editor.',
+'File %s could not be read, and has no fallback':'Não foi possível ler o arquivo %s e não há substituto.',
+'Dropping active connection':'Encerrando a conexão ativa',
+'Trying to send data on closed connection':'Tentativa de enviar dados por uma conexão encerrada',
+'FATAL ERROR: ':'ERRO FATAL — ',
+'OS.execute failed: %s [%s] Output: %s \nExit Code %d':'Falha em OS.execute para %s [%s]. Saída do comando — %s \nCódigo de saída %d',
+}

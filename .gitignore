@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+*.exe
+*.zip
+*.log
+savegame.json
+tela-pt-br.cfg
+dependencies/
+.env*

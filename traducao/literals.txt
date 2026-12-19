@@ -1,0 +1,230 @@
+Why I want to learn Git|Por que quero aprender Git
+So that I can undo mistakes|Para poder desfazer meus erros
+To track my projects over time|Para acompanhar a evolução dos meus projetos
+(I still need to write this.)|(Ainda preciso escrever esta parte.)
+(Has been stolen by your cat.)|(Seu gato roubou o formulário.)
+The glass is full of water.|O copo está cheio de água.
+List of current students|Lista de alunos da turma
+Initial version|Versão inicial
+Added two students|Adiciona dois alunos
+A tiny spider web is next to your window.|Há uma teia de aranha bem pequena junto à janela.
+A big spider web sticks above your bed.|Há uma teia de aranha enorme em cima da cama.
+An extra thick spider web is right beside your door.|Há uma teia de aranha bem grossa ao lado da porta.
+A cozy bed.|Uma cama aconchegante.
+A yellow cozy bed.|Uma cama amarela e aconchegante.
+grep -li yellow|grep -li amarel
+This piggy bank belongs to the big sister.|Este cofrinho pertence à irmã mais velha.
+It contains 10 coins.|Tem 10 moedas.
+Has 10 coins.|Tem 10 moedas.
+10 coins|10 moedas
+A young girl with brown, curly hair.|Uma menina de cabelos castanhos e cacheados.
+Little sister comes in|A irmã mais nova entra
+It is empty.|Está vazio.
+Little sister does something|A irmã mais nova apronta
+The beginning|O começo
+The Beginning|O começo
+Looks very hungry.|Parece estar com muita fome.
+very hungry|muita fome
+A small child.|Uma criança pequena.
+It really loves cats!|Ela adora gatos!
+It's holding a lollipop.|Está segurando um pirulito.
+The child buys something|A criança compra alguma coisa
+The child climbs somewhere|A criança sobe em algum lugar
+Looks happy. :)|Parece feliz. :)
+Oh no|Ah, não
+It's sleeping.|Está dormindo.
+Nap time!|Hora da soneca!
+You wrap the birthday present, and grab your concert ticket.|Você embrulha o presente de aniversário e pega o ingresso do show.
+Evening preparations|Preparativos para a noite
+You go to the birthday party!|Você vai à festa de aniversário!
+Go to the birthday|Ida à festa de aniversário
+You go to the concert!|Você vai ao show!
+Go to the concert|Ida ao show
+to the birthday|à festa de aniversário
+to the concert|ao show
+You leave your house and start walking to school.|Você sai de casa a caminho da escola.
+Good morning!|Bom dia!
+You walk on the right side of the street.|Você anda pelo lado direito da rua.
+Right side|Lado direito
+You jump over an manhole in the walkway, and arrive at school on time.|Você pula um bueiro na calçada e chega à escola na hora certa.
+"Jump"|"O salto"
+Suddenly, you fall down, splash into stinking water, and are eaten by an alligator.|De repente, você cai na água fedorenta e um jacaré devora você.
+A new friend|Um novo amigo
+You walk on the left side of the street.|Você anda pelo lado esquerdo da rua.
+Left side|Lado esquerdo
+Because you\'re kind of late, you start running. Someone throws a piano out of their windows, and it smashes you.|Como está quase na hora, você sai correndo. Alguém joga um piano pela janela e ele cai em cima de você.
+Sounds nice|Que som bonito
+You\'re not in a hurry, and walk slowly. You even get some ice cream on your way. You arrive at school too late, your teacher is angry, and you are expelled.|Sem pressa, você caminha devagar e até toma um sorvete. Chega tão tarde que o professor se irrita e você acaba fora da escola.
+"Yum"|"Que delícia"
+You do not have a baguette.|Você não tem uma baguete.
+You do not have coffee.|Você não tem café.
+You do not have a donut.|Você não tem um donut.
+You have a baguette.|Você tem uma baguete.
+You buy a baguette|Você compra uma baguete
+You ate a baguette.|Você comeu uma baguete.
+You eat the baguette|Você come a baguete
+You have coffee.|Você tem café.
+You buy some coffee|Você compra café
+You drank coffee.|Você tomou café.
+You drink the coffee|Você toma o café
+You have a donut.|Você tem um donut.
+You buy a donut|Você compra um donut
+You ate a donut.|Você comeu um donut.
+You eat the donut|Você come o donut
+You ate.*baguette|Você comeu.*baguete
+You drank.*coffee|Você tomou.*café
+You ate.*donut|Você comeu.*donut
+Remember to checkout the blue branch tag when you want it to grow with the timeline.|Para que a branch avance com a linha do tempo, faça checkout na etiqueta azul da branch.
+Just woke up. Is hungry.|Acabou de acordar. Está com fome.
+Had blueberry pancakes with maple syrup for breakfast.|Comeu panquecas de mirtilo com xarope de bordo no café da manhã.
+Pancakes!|Panquecas!
+Is at work.|Está no trabalho.
+Go to work|Vai trabalhar
+Had muesli with oats and strawberries for breakfast.|Comeu cereal com aveia e morangos no café da manhã.
+Muesli!|Cereal!
+A small, but heavy glass ball.|Uma bola de vidro pequena, mas pesada.
+A thin book, that's standing upright.|Um livro fino, em pé.
+A candle, burning with a blue flame.|Uma vela acesa com uma chama azul.
+A smoke detector. It's absolutely silent.|Um detector de fumaça. Está em silêncio absoluto.
+absolutely silent|silêncio absoluto
+The ball is now touching the book.|A bola está encostada no livro.
+The book has fallen over.|O livro tombou.
+The candle has been blown out.|A vela se apagou.
+The end|O fim
+The ball rolls towards the book|A bola rola em direção ao livro
+The book falls over|O livro cai
+The book blows out the candle|A queda do livro apaga a vela
+The candle is burning with a blue flame.|A vela está acesa com uma chama azul.
+It's burning!|Está acesa!
+It's been blown out.|A vela se apagou.
+grep burning|grep acesa
+grep -v burning|grep -v acesa
+A hammer, balancing on its handle.|Um martelo equilibrado sobre o cabo.
+A bottle, containing a clear liquid.|Uma garrafa com um líquido transparente.
+A white sugar cube.|Um cubo de açúcar branco.
+Line 1|Linha 1
+Line 2|Linha 2
+Line 4|Linha 4
+One line|Uma linha
+Another line|Mais uma linha
+Final line|Última linha
+Oh nice, I added a fourth line!|Legal! Acabei de acrescentar a quarta linha!
+The bike shed should be|O bicicletário deve ser
+The bikeshed should be|O bicicletário deve ser
+ green"| verde"
+ blue"| azul"
+"initial"|"Início"
+friends version|Versão do amigo
+You just woke up.|Você acabou de acordar.
+You are NOT wearing underwear.|Você está SEM roupa íntima.
+You are NOT wearing pants.|Você está SEM calça.
+You are NOT wearing a shirt.|Você está SEM camisa.
+You are NOT wearing shoes.|Você está SEM sapatos.
+You are wearing shoes.|Você está de sapatos.
+You are wearing pants.|Você está de calça.
+You are wearing underwear.|Você está de roupa íntima.
+You are wearing a shirt.|Você está de camisa.
+Put on shoes|Calce os sapatos
+Put on pants|Vista a calça
+Put on underwear|Vista a roupa íntima
+Put on shirt|Vista a camisa
+shoes[\s\S]*pants[\s\S]*underwear|sapatos[\s\S]*calça[\s\S]*roupa íntima
+echo important >|echo importante >
+Initial commit|Commit inicial
+important content|conteúdo importante
+Improve essay|Melhora a redação
+Less-good version|Versão um pouco pior
+good version|versão boa
+bad version|versão ruim
+\"Improve\" essay|\"Melhora\" a redação
+More numberrrrrs|Mais númerrrrros
+More numbers|Mais números
+this is fine again|aqui voltou a ficar tudo bem
+this is fine|aqui está tudo bem
+this is also fine|aqui também está tudo bem
+this is very bad|isto está muito ruim
+-m fine|-m "Tudo bem"
+"also fine"|"Também está bem"
+"very bad"|"muito ruim"
+"fine again"|"Tudo bem de novo"
+Thanks!|Valeu!
+You still have your key.|A chave ainda está no seu bolso.
+Your pocket is empty.|Seu bolso está vazio.
+Is on the ground.|Está no chão.
+Is holding a key in its beak.|Tem uma chave no bico.
+Apple Pie:|Torta de maçã
+creating a recipe|Cria uma receita
+- 4 Apples|- 4 maçãs
+Adding ingredients|Adiciona ingredientes
+- 500g Flour|- 500 g de farinha
+- 200g Sugar|- 200 g de açúcar
+- Pinch of Salt|- Uma pitada de sal
+"Flour"|"farinha"
+"Salt"|"sal"
+"event |"evento 
+Adding feature |Adiciona o recurso 
+toothbrush sharing|Compartilhamento de escovas de dentes
+First idea|Primeira ideia
+Is my phone upside down? App|Aplicativo “Meu celular está de cabeça para baixo?”
+Another idea|Outra ideia
+You wake up.|Você acorda.
+You drink coffee.|Você toma café.
+First things first|Primeiro o mais importante
+You hear a knock on the door.|Você ouve alguém bater à porta.
+Who's there?|Quem está aí?
+Why do you want to learn how to use time machines?|Por que você quer aprender a usar máquinas do tempo?
+To make sure that my cat doesn't eat my homework.|Para que meu gato não coma minha lição de casa.
+So I don't have to keep copies of all my essays.|Para não precisar guardar cópias de todas as minhas redações.
+To collaborate with other time travel students.|Para trabalhar com outros estudantes de viagens no tempo.
+Other, please specify:|Outro motivo
+Signature|Assinatura
+"You"|"Você"
+My master password is|Minha senha fictícia é
+This blob really should not exist|Este blob não deveria existir
+This is a virus|Isto é um vírus
+Clever commit message|Uma mensagem de commit genial
+First commit|Primeiro commit
+Second commit|Segundo commit
+Third commit|Terceiro commit
+a commit named|um commit chamado
+new content|novo conteúdo
+I am precious|Sou precioso
+I'm the left arm|Sou o braço esquerdo
+I'm the right arm|Sou o braço direito
+I'm the left leg|Sou a perna esquerda
+I'm the right leg|Sou a perna direita
+A new day is starting|Um novo dia começa
+"Start"|"Início"
+Walking down the Main Lane.|Você anda pela rua principal.
+Walking down the Side Lane.|Você anda pela rua lateral.
+Main Lane|Rua principal
+Side Lane|Rua lateral
+Improved version|Versão melhorada
+Even better version|Versão ainda melhor
+Marvelous version|Versão maravilhosa
+echo hi >|echo oi >
+!= hi|!= oi
+What do you think?|O que você acha?
+"Green"|"Verde"
+"Blue"|"Azul"
+git grep green|git grep verde
+git grep blue|git grep azul
+A yellow cupboard with lots of drawers.|Um armário amarelo com muitas gavetas.
+A really big yellow shelf.|Uma estante amarela enorme.
+A comfortable, yellow bed with yellow cushions.|Uma cama amarela confortável com almofadas amarelas.
+"yellow bed"|"cama amarela"
+echo SPECIAL >|echo ESPECIAL >
+Had pancakes with strawberries for breakfast.|Comeu panquecas com morangos no café da manhã.
+Let's make this breakfast compromise|Um acordo para o café da manhã
+I'm really committed to our friendship! <3|Tenho um compromisso com a nossa amizade! <3
+Write a letter|Escreve uma carta
+grep committed|grep compromisso
+Best version|Melhor versão
+echo something else >|echo outra coisa >
+echo something >|echo alguma coisa >
+this should happen first|isto deve acontecer primeiro
+and this should happen after that|e isto deve acontecer depois
+Both together|Os dois juntos
+this is some other change|esta é outra mudança
+Something else|Outra coisa
+Hey $(git config user.name), nice to meet you!|Oi, $(git config user.name), prazer em conhecer você!

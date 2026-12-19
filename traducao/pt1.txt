@@ -1,0 +1,83 @@
+1 Vivendo perigosamente
+d Então você quer entrar na Escola de Viagens no Tempo e aprender a usar a máquina do tempo chamada Git!||Que aventura!||Falta pouco para terminar a inscrição. Abra form.txt e escreva mais um motivo para aprender Git.
+f De repente, seu gato pula na mesa, pega o formulário e sai correndo! Ah, não! Lá se foi todo o seu trabalho.||Você precisa de um jeito melhor de guardar o formulário.||Quando quiser continuar, clique em “Próxima fase”.
+# Adicione mais uma linha a form.txt.
+2 Cópias de segurança
+d Desta vez, você fez várias cópias de segurança do formulário. Clique em cada arquivo para ver o que tem dentro!
+f Bem, até que funciona.||Mas imagine acabar com centenas de cópias desse formulário. Como saber qual é a versão certa?||E, se você trabalhar em equipe, vai ter que ficar enviando cópias de um lado para o outro.||Está na hora de experimentar aquelas máquinas do tempo!
+# Adicione mais uma linha a form2_really_final.txt.
+3 Entre na máquina do tempo
+d Você passou na seleção da Escola de Viagens no Tempo! Hoje é seu primeiro dia de aula.||“Antes de usar a máquina do tempo, você precisa inicializá-la”, explica o professor.||Arraste a carta azul para o espaço acima para jogá-la!
+# Inicialize a máquina do tempo.
+f Boa! Viu o esquilo-coruja que apareceu? Ele vai acompanhar você nas viagens e mostrar em que ponto do tempo você está.
+4 A linha de comando
+d As cartas foram feitas para facilitar o uso do Git e ajudar você a lembrar os comandos. Se está começando agora, pode continuar usando as cartas!
+c Há outra forma de usar o Git.||Experimente digitar `git init` no terminal preto abaixo e pressione Enter!
+# Inicialize a máquina do tempo.
+f Legal! Tudo o que você faz com as cartas também pode fazer pela linha de comando.||Com um pouco de prática, dá para resolver muitas tarefas mais rápido pelo terminal do que pela interface gráfica.
+5 Seu primeiro commit
+d Sua máquina do tempo pode registrar o estado dos objetos ao seu redor. Vamos praticar?||(O professor coloca água em um copo.)
+c Se preferir, digite no terminal preto os comandos escritos na carta.||Isso é opcional, mas vai ser muito útil fora do jogo. E você ainda ganha uma medalha de ouro brilhante! :)
+# Registre o estado do copo (glass) em um commit.
+# Mude o conteúdo de glass.
+# Faça um segundo commit.
+f Muito bem! Você pode experimentar fazer mais alguns commits. Quando quiser avançar, clique em “Próxima fase”.
+6 Trabalho em equipe
+d Vamos incluir seu nome na lista de alunos!||Já tenho um segundo commit dessa lista na minha máquina do tempo. Vamos trabalhar juntos?
+c Use as setas para cima e para baixo para recuperar comandos anteriores. Assim, você não precisa digitar comandos longos duas vezes.
+f Boas-vindas à Escola de Viagens no Tempo! :) Até a primeira aula de amanhã!
+# Use git pull para trazer o segundo commit do professor.
+# Adicione seu nome à lista de alunos em students.
+# Faça um commit com a mudança.
+# Use git push para enviar o resultado ao professor.
+7 Visitas inesperadas
+d No fim do primeiro dia de aula, você recebe a chave do seu quarto. Abre a porta, sem conseguir conter a empolgação, e encontra... teias de aranha! Teias por toda parte!||Use a carta rm para remover todas as teias que encontrar.
+c No terminal, você pode apagar de uma só vez os arquivos que terminam em web.||    rm *web
+# Remova todas as teias de aranha.
+# Mas não jogue fora a cama (bed)!
+f Agora o quarto está limpo e aconchegante. Hora de desfazer as malas!
+8 Decoração de interiores
+d Com o quarto em ordem, você começa a desfazer as malas. Que sorte! Os dois móveis que você trouxe combinam com a cor da cama.||Use a carta touch para montar cada móvel. Você escolhe os nomes.||Abra bed para descobrir a cor da cama. Escreva uma descrição para cada móvel novo e inclua a mesma cor.
+# Acrescente mais dois móveis.
+# Use a cor da cama na descrição de todos os móveis.
+f Agora sim, está se sentindo em casa?
+9 Viagem no tempo
+d Os blocos amarelos são momentos congelados no tempo. Chamamos cada um deles de commit. Use a carta checkout para viajar de um para outro. Experimente!||Consegue descobrir o que aconteceu aqui? Vá ao último commit, edite os arquivos para resolver o problema e faça um novo commit.
+c Para visitar um commit específico, digite `git checkout`, dê um espaço e clique com o botão direito no commit desejado.||O identificador único do commit aparecerá no terminal.
+# Faça as irmãs voltarem às boas.
+f Ótimo! Agora que você já conhece melhor a máquina do tempo, vamos explorar situações um pouco mais complicadas...
+10 Commits em paralelo
+d Criar linhas do tempo paralelas é permitido e seguro!||Quando tudo deu errado neste zoológico? Volte ao último commit em que tudo estava bem e crie um universo paralelo onde todos fiquem felizes!
+c O bichinho azul representa HEAD, o ponteiro que indica o commit atual.||Para voltar um commit, use|    git checkout HEAD^|Para voltar dois, use|    git checkout HEAD~2
+# Cuide para que a criança fique feliz.
+# Dê algo para o leão comer.
+f Ufa! Esse final parece bem melhor.||Você pode criar outras linhas do tempo paralelas ou prolongar as que já existem.||Quando quiser continuar, a próxima missão já está à sua espera...
+11 Criação de branches
+d Você tem dois convites para a mesma noite! Um é para o show da sua banda favorita. O outro é para o aniversário do seu melhor amigo. E agora? Como aprendiz de viajante do tempo, você pode ir aos dois!||Para distinguir as linhas do tempo, crie portais. No Git, eles se chamam branches.
+c Com as branches, também fica fácil viajar pela linha de comando. Depois de criar a branch birthday, use `git checkout birthday` para ir até ela.
+# Crie a branch birthday na linha do tempo do aniversário.
+# Crie a branch concert na linha do tempo do show.
+f Agora você pode viajar entre as duas branches com git checkout. Experimente!||Seu amigo adorou ver você na festa e você ainda conseguiu um autógrafo no ingresso do show. Viva!
+12 As branches acompanham você
+d Há dois jeitos de ir ao fim de uma linha do tempo. Você pode ir direto ao commit ou até a etiqueta da branch.||No segundo caso, a branch avança com você a cada novo commit e continua apontando para o fim da linha do tempo.
+c Para entrar na branch, use `git checkout nome_da_branch`.||Para ir ao último commit sem entrar na branch, use `git checkout --detach nome_da_branch`.
+# Vá direto ao último commit amarelo do aniversário, altere you e faça um commit.
+# Vá à branch azul concert, altere you e faça um commit.
+13 Exclusão de branches
+d A vida é cheia de perigos, né? Até o caminho para a escola parece arriscado!||Esta segunda-feira está especialmente difícil. Você conseguiu chegar à escola, mas há algumas linhas do tempo que seria melhor deixar para trás.
+# Apague as branches ruins e mantenha apenas a melhor.
+f Pensando bem, será que você prefere a linha do tempo do sorvete à principal? :)
+14 Como mover branches
+d Alguém trocou as branches de lugar! Você pode recriá-las ou movê-las diretamente.||Entre na branch que quer mover.|    git checkout <branch>|Aponte-a para o commit correto.|    git reset --hard <commit>||A branch donut já está no lugar certo, mas ainda falta comer o donut! No arquivo you, siga o exemplo da frase sobre a baguete.
+# Você comeu uma baguete na branch baguette?
+# Você tomou café na branch coffee?
+# Você comeu um donut na branch donut?
+15 União de linhas do tempo
+d Quer dormir um pouco mais? Faça cada atividade da manhã em um universo paralelo e, no fim, junte as linhas do tempo!
+# Monte uma manhã com baguete, café e donut.
+# Termine em um commit de merge.
+f Será que dá para descansar mais se você dormir em várias linhas do tempo ao mesmo tempo?
+16 Contradições
+d Às vezes, duas linhas do tempo se contradizem.||Sam quer juntar duas versões da manhã, mas em cada uma comeu algo diferente no café da manhã.||Tente unir as duas linhas. Vai surgir um conflito! Abra o arquivo para ver os trechos em conflito. Você pode escolher uma versão ou combinar as duas. Remova os marcadores >>>, <<< e === e faça um novo commit para concluir o merge.||Deixe o resultado na branch main.
+# Resolva o conflito do café da manhã na branch main.
+f Hum, esse café da manhã parece delicioso!

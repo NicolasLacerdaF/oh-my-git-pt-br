@@ -1,0 +1,36 @@
+init|Arraste para o espaço acima para iniciar a máquina do tempo.
+clone|Crie uma cópia do repositório de outra pessoa.
+config-name|Defina seu nome. Só vale dentro do jogo.
+config-email|Defina seu e-mail no jogo.
+checkout|Viaje até um commit ou uma branch.
+checkout-file|Desfaça as alterações locais de um arquivo.
+checkout-from|Restaure o arquivo do commit no índice e na pasta local.
+commit-a|Faça um commit com as mudanças em arquivos rastreados.
+commit-auto|Registre o estado atual e descreva a mudança.
+merge|Una a outra linha do tempo à sua com um merge.
+merge-abort|Cancele o merge e volte ao estado anterior.
+rebase|Reaplique os eventos da sua linha do tempo a partir do commit escolhido.
+pull|Traga e integre as mudanças do remoto.
+fetch|Busque as mudanças do remoto sem alterar sua linha do tempo.
+push|Envie sua linha do tempo ao repositório remoto.
+rebase-interactive|Reordene os eventos após o commit escolhido.
+rebase-continue|Continue o rebase em andamento.
+reset-hard|Mova a branch até o commit e descarte mudanças locais.
+reset|Volte ao commit e atualize o índice. Mantenha os arquivos locais.
+reset-file|Restaure no índice a versão do arquivo que está no commit atual.
+cherry-pick|Reaplique a mudança deste commit.
+revert|Crie um commit que desfaça as mudanças do commit escolhido.
+bisect-start|Comece a busca pelo commit que introduziu o problema.
+bisect-good|Marque o commit como bom. Continue usando good ou bad a cada salto.
+bisect-bad|Marque o commit como ruim. Continue usando good ou bad a cada salto.
+add|Copie a versão atual do arquivo para o índice.
+rm|Apague o arquivo da pasta de trabalho e do índice.
+commit|Faça um commit com o que está preparado no índice.
+show|Veja o que mudou neste commit.
+branch|Crie uma branch no ponto atual.
+branch-delete|Apague uma branch.
+reflog|Veja para onde a referência apontou no passado.
+file-new|Crie um arquivo.
+file-delete|Apague um arquivo.
+file-rename|Renomeie um arquivo.
+file-copy|Faça uma cópia do arquivo.

@@ -1,0 +1,110 @@
+17 Um passo de cada vez
+d Boas-vindas à aula de hoje! Vamos aprender a escolher com mais precisão o que entra em cada commit.||Compare as duas linhas do tempo. As duas chegam ao mesmo resultado, mas uma delas mostra com muito mais clareza o que aconteceu.
+# Escolha a linha mais clara e faça o alarme tocar!
+18 Novos arquivos no índice
+d Até agora, cada commit registrava o estado de todos os objetos. Mas o Git permite escolher quais mudanças entram em cada commit!||É para isso que serve o índice, também chamado de área de preparação. É nele que você prepara o próximo commit. No jogo, o brilho azul ao redor dos ícones dos arquivos representa o índice.||O índice começa vazio. Para incluir um arquivo novo no commit, primeiro adicione o arquivo ao índice.
+c O terminal completa nomes para você! Comece a digitar o nome de um arquivo e pressione Tab para completar o restante.
+# Adicione a vela (candle) ao índice.
+# Faça um commit.
+19 Atualize os arquivos no índice
+d Quando você edita um arquivo, a cópia no índice continua como estava. Use `git add` para atualizar o índice com a versão modificada.||Vamos tentar?||Compare os ícones no painel de arquivos. A versão atual aparece em branco e a do índice, em azul. Eles mostram quando as duas versões são iguais ou diferentes.
+# Altere o arquivo da vela (candle).
+# Adicione a vela ao índice.
+# Faça um commit.
+20 Desfaça mudanças no índice
+d Viu a sombra escura atrás dos ícones? Ela representa a versão de cada arquivo no último commit.||Nesta fase, alguém apagou todas as velas e já adicionou a mudança ao índice. Mas você só quer apagar a vela vermelha no próximo commit!||Use `git reset` com o nome de um arquivo para restaurar a versão dele no índice.
+# Restaure no índice as velas verde e azul.
+# Faça um commit.
+21 Prepare as mudanças aos poucos
+d O índice permite escolher exatamente o que entra em cada commit. Vamos usá-lo para contar uma história, um acontecimento por vez!
+# Altere os três objetos para criar uma sequência lógica.
+# Adicione apenas uma dessas mudanças ao índice.
+# Faça um commit.
+# Faça outro commit com apenas uma mudança.
+# Faça um terceiro commit com a última mudança.
+22 A quatro mãos
+d Seu amigo acrescentou uma linha à redação! Traga a mudança, escreva a terceira linha e envie o resultado para ele.||Continuem se revezando até a redação ter cinco linhas.
+# Receba a segunda linha do seu amigo.
+# Receba a quarta linha do seu amigo.
+# Envie a terceira linha ao seu amigo.
+# Envie a quinta linha ao seu amigo.
+23 Mudanças em conflito
+d Você e seu amigo trabalharam no mesmo arquivo. Agora vocês querem sincronizar as duas versões!
+# Faça um commit com suas mudanças locais.
+# Veja a sugestão do seu amigo, combinem uma solução e envie o resultado.
+24 Rebase
+d Parece que usar universos paralelos para economizar tempo de manhã vai contra as regras da Associação Internacional de Viagens no Tempo. Você vai ter que fazer uma coisa de cada vez.||Arraste a carta rebase até um commit. Ela vai reaplicar os acontecimentos da sua linha do tempo a partir daquele ponto. Use essa técnica para visitar as três lojas em uma única linha do tempo, sem bifurcações.||Essa será a nossa realidade principal. Faça a branch main apontar para o fim dela!
+# Una as três histórias em sequência e mova a branch main.
+f Repare que as outras linhas do tempo e os commits continuam ali. Se algo der errado, você pode voltar até eles.||É difícil destruir algo de vez com essa máquina do tempo!
+25 Reordene os acontecimentos
+d Opa, parece que tem algo fora de lugar! Consegue colocar os acontecimentos na ordem certa?||Há duas maneiras. Arraste a carta de rebase interativo até o commit anterior ao primeiro que quer mudar. No arquivo que abrir, reorganize as linhas e salve.||Ou leve main de volta ao primeiro commit e use cherry-pick para reaplicar os commits, um a um, na ordem certa. Há cartas para as duas estratégias!
+# Reordene os commits para se vestir na ordem certa.
+f Que tal reiniciar a fase e testar a outra estratégia? Qual das duas você prefere?
+26 Recupere um arquivo apagado
+d Ah, não! Você apagou o arquivo essay, a redação que passou a noite escrevendo!||Ainda bem que o Git pode ajudar. Use `git checkout` para recuperar o arquivo.
+# Restaure essay com o texto “conteúdo importante”.
+27 Recupere uma versão antiga
+d Você gostava mais da redação do primeiro commit e quer recuperá-la. O checkout também permite restaurar arquivos de commits antigos. Substitua os campos entre colchetes pelo identificador do commit e pelo nome do arquivo.||    git checkout [commit] [arquivo]
+# Recupere a primeira versão da redação e faça um novo commit.
+28 Desfaça um commit com erro
+d Ah, não! O último commit saiu errado. Como voltar a um ponto em que dê para tentar de novo?||Use `git reset [commit]`. Esse comando faz duas coisas.||• Move a branch atual para o commit escolhido.|• Restaura o índice para o estado daquele commit.||Os arquivos na sua pasta de trabalho ficam como estão. Assim, você pode corrigir o erro e refazer o commit.
+# No último commit de main, inclua de 1 a 10 em numbers.
+# Use a mensagem de commit “Mais números”.
+# Retire da branch main o commit com o erro de digitação.
+29 Enviei uma alteração com erro
+d Acabamos de ver como desfazer e corrigir um commit local. Mas e se você já o enviou ao repositório remoto?||Para desfazer os efeitos desse commit e preservar o histórico compartilhado, use `git revert`. Depois, envie a correção à equipe.
+# Remova o problema da branch main da equipe.
+# Preserve o histórico de commits.
+30 Volte ao ponto em que estava
+d Imagine que você estava examinando um commit antigo e depois voltou à branch main.||Na hora do almoço, você se distraiu tanto que agora não lembra qual era aquele commit. Como descobrir?||Um comando mostra para onde HEAD apontou ao longo do tempo.||    git reflog
+# Descubra onde você estava e volte para lá!
+31 Clone um repositório
+d Seu amigo tem um problema! Clone o repositório, crie uma branch chamada solution e resolva o problema nela.||Quando terminar, faça um commit. Nesta fase, use `git tag pr` para simular a abertura de um pull request.
+32 A estrada de tijolos amarelos
+d Afaste um pouco a câmera com a roda do mouse. :)||Ah, não! Em algum momento do dia, você perdeu a chave!||Dá para examinar cada commit, mas sua máquina do tempo tem um jeito mais rápido de descobrir quando tudo deu errado.||Jogue a carta bisect start. Vá a um commit em que a chave já sumiu e jogue bisect bad. Depois, volte a um commit antigo em que a chave ainda estava no seu bolso e jogue bisect good. Continue marcando cada ponto que o Git escolher.||Ao descobrir o último commit bom, mova main de volta até ele. O que aconteceu com a chave depois que você a perdeu?
+# Encontre o último commit em que a chave ainda estava com você.
+f Muito bem! :) Só tem um problema. Agora você vai precisar andar até em casa de novo...
+33 Guarde mudanças no stash
+d Às vezes, você precisa interromper uma tarefa e guardar as mudanças sem fazer um commit. O Git tem uma pilha de mudanças temporárias chamada stash. Para guardar o que está fazendo, use||    git stash push||---|Dica 1|---|Dica 2|---|Dica 3
+# Guarde as mudanças atuais no stash.
+f Pronto! Suas mudanças estão guardadas. :)
+34 Recupere mudanças do stash
+d Para trazer de volta as mudanças mais recentes do stash para a pasta de trabalho, use||    git stash pop||Quando tudo dá certo, o Git remove essa entrada da pilha. Para aplicar as mudanças e manter uma cópia no stash, use||    git stash apply||---|Dica 1|---|Dica 2|---|Dica 3
+# Recupere as mudanças e retire a entrada da pilha.
+f Viva! Suas mudanças estão de volta! :)
+35 Esvazie o stash
+d Para consultar a pilha, use|    git stash list||Acumulou mudanças demais? Para apagar todas, use|    git stash clear||Para descartar apenas uma entrada, indique qual delas quer apagar.|    git stash drop <entrada>||Nesta fase, esvazie o stash!||---|Dica 1|---|Dica 2|---|Dica 3
+# Esvazie a pilha do stash.
+f Tudo limpo! :)
+36 Crie uma branch a partir do stash
+d Quer manter suas mudanças em outra branch, fora de main? Crie uma branch a partir de uma entrada do stash.||    git stash branch <nome-da-branch> <entrada>||Para usar a entrada mais recente, basta omitir o último argumento.||Crie uma branch com as mudanças guardadas!||---|Dica 1|---|Dica 2|---|Dica 3
+# Crie uma branch a partir das mudanças guardadas.
+f Suas mudanças estão em uma nova branch! :)
+37 Resolva um conflito no stash
+d Se você continuou editando um arquivo depois de guardar mudanças no stash, pode haver um conflito ao reaplicá-las. Vamos praticar!||Recupere as mudanças com||    git stash pop||Resolva o conflito, faça um commit com o resultado e, por último, esvazie a pilha do stash.||---|Dica 1|---|Dica 2|---|Dica 3
+# Resolva o conflito e faça um commit.
+# Esvazie a pilha do stash.
+f Pronto! Você recuperou as mudanças. :)
+38 Crie tags
+d Alguns commits marcam momentos especiais, como o lançamento de uma nova versão.||Para identificar esses commits, use uma etiqueta chamada tag.||    git tag <nome-da-tag>||Escolha um nome e crie uma tag no commit atual.||---|Dica 1|---|Dica 2|---|Dica 3
+# Crie uma tag.
+f Boa! Você marcou seu primeiro commit com uma tag. :)
+39 Apague tags
+d Criou tags demais? Sem problema! Para apagar uma delas, use||    git tag -d <nome-da-tag>||Remova todas as tags deste repositório!||---|Dica 1|---|Dica 2|---|Dica 3
+# Remova todas as tags.
+f Muito bem! :)
+40 Marque um commit anterior
+d Esqueceu de criar a tag na hora do commit? Tudo bem! Você também pode marcar commits antigos.||    git tag <nome-da-tag> <hash-do-commit>||Crie uma tag chamada v1 no commit “Adiciona o recurso 2”.||---|Dica 1|---|Dica 2|---|Dica 3
+# Marque o segundo commit com a tag v1.
+f Muito bem! :)
+41 Tags em repositórios remotos
+d Nem toda tag é sincronizada automaticamente. Crie v2 no último commit, envie-a para friend e traga v1 para cá.||Envie uma tag ou todas elas.|    git push <remoto> <tag>|    git push <remoto> --tags|Para apagar uma tag remota, use|    git push <remoto> --delete <tag>|Para sincronizar e excluir tags locais ausentes no remoto, use|    git fetch <remoto> --prune --prune-tags
+# Tenha a tag v1 no repositório local.
+# Tenha a tag v2 no repositório local.
+# Envie a tag v2 ao repositório remoto.
+42 Modo livre vazio
+d Este é um repositório vazio. Experimente à vontade!
+43 Modo livre com um remoto
+d Aqui você tem um repositório remoto para explorar! Experimente pull, fetch e push.||Como enviar tags e branches ao remoto? E como apagá-las de lá?
+44 Modo livre com três commits
+d Aqui você pode experimentar à vontade!||Use as cartas ou o terminal. Este terminal executa comandos Git de verdade! Algumas ideias para começar.||• Faça um commit que una três linhas do tempo de uma só vez.|• Crie e apague algumas tags.|• Crie uma linha do tempo independente de todas as outras.

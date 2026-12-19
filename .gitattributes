@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.pck binary
+*.png binary
+traducao/literals.txt whitespace=-blank-at-eol
+traducao/localizacao.gd -text whitespace=-blank-at-eof
+*.ps1 text eol=crlf
