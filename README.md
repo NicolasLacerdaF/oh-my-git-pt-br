@@ -11,7 +11,7 @@
 
 ![Uma fase de Oh My Git! localizada para português](docs/imagens/fase.png)
 
-**[Baixar adaptação](https://github.com/NicolasLacerdaF/oh-my-git-pt-br/archive/refs/heads/main.zip)** · **[Jogo original](https://blinry.itch.io/oh-my-git)** · **[Contribuir](CONTRIBUTING.md)**
+**[Baixar adaptação](https://github.com/NicolasLacerdaF/oh-my-git-pt-br/releases/latest/download/Oh-My-Git-PT-BR-adaptacao.zip)** · **[Versões](https://github.com/NicolasLacerdaF/oh-my-git-pt-br/releases)** · **[Jogo original](https://blinry.itch.io/oh-my-git)** · **[Contribuir](CONTRIBUTING.md)**
 
 </div>
 
@@ -35,7 +35,7 @@ O projeto valoriza o trabalho dos criadores originais e convida quem joga a conh
 ## Como jogar no Windows
 
 1. Baixe a versão original **0.6.5 para Windows** na [página dos autores](https://blinry.itch.io/oh-my-git) e extraia o ZIP.
-2. Baixe e extraia o [ZIP da adaptação](https://github.com/NicolasLacerdaF/oh-my-git-pt-br/archive/refs/heads/main.zip).
+2. Baixe e extraia o [ZIP da adaptação](https://github.com/NicolasLacerdaF/oh-my-git-pt-br/releases/latest/download/Oh-My-Git-PT-BR-adaptacao.zip).
 3. Abra a pasta da adaptação e execute `Instalar-PT-BR.cmd`. Selecione a pasta extraída do jogo original e escolha onde criar a edição em português.
 4. Na nova pasta, execute `oh-my-git-pt-BR.exe`.
 
